@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+Sitemap: https://dulizhan-kappa.vercel.app/sitemap.xml
+
+Host: https://dulizhan-kappa.vercel.app

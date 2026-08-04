@@ -1,0 +1,140 @@
+=======================================
+北美锂电池储能 SEO 关键词策略
+Target: Google US / Canada
+=======================================
+
+【一、核心产品关键词】
+=======================================
+lithium ion battery
+lithium battery
+LiFePO4 battery
+energy storage battery
+battery storage system
+
+【二、应用场景关键词】
+=======================================
+Home Energy Storage System
+Residential Battery Storage
+Solar Battery Storage
+Solar Plus Storage System
+Home Backup Battery
+Off-grid Solar System
+Grid-tie Battery System
+Commercial Energy Storage
+Industrial Battery Storage
+Utility Scale Battery Storage
+Business Energy Storage
+Emergency Power Backup
+
+【三、技术差异化关键词（核心竞争力）】
+=======================================
+Smart BMS
+Battery Management System
+AI-powered BMS
+IoT-enabled battery monitoring
+Real-time battery monitoring
+Cloud-based BMS
+Machine learning battery optimization
+Active cell balancing
+Predictive battery maintenance
+SOC estimation algorithm
+Battery health monitoring
+Digital twin battery
+
+【四、北美市场认证关键词】
+=======================================
+UL 1973 certified battery
+UL 9540 certified
+UL 2054 battery pack
+UL certified lithium battery
+CE certified battery
+UN 38.3 certified
+IEC 62133 compliant
+
+【五、规格与参数关键词】
+=======================================
+48V lithium battery
+12V lithium battery
+24V lithium battery
+400Ah lithium battery
+100Ah lithium battery
+200Ah lithium battery
+5kWh battery storage
+10kWh home battery
+20kWh solar battery
+High capacity battery
+Long cycle life battery
+Fast charging battery
+Deep cycle battery
+
+【六、采购与供应商关键词】
+=======================================
+Lithium battery manufacturer
+Energy storage supplier
+Battery storage system provider
+OEM lithium battery
+Custom battery pack
+Battery system integration
+Lithium battery wholesale
+
+【七、长尾巴关键词（高转化）】
+=======================================
+Best lithium battery for solar storage 2026
+LiFePO4 vs lead acid battery comparison
+Home energy storage system with smart BMS
+UL certified lithium battery for home
+48V LiFePO4 battery with active balancing
+How to choose solar battery storage
+Battery storage system for California
+Best home backup battery for power outage
+Solar battery storage with app monitoring
+Industrial battery storage with remote monitoring
+
+【八、问题型关键词】
+=======================================
+How does a lithium battery energy storage system work?
+What is SOC accuracy in battery management?
+How long do lithium batteries last for solar?
+What is a BMS and why is it important?
+How to maintain lithium battery storage?
+What is active cell balancing?
+Is lithium battery safe for home use?
+
+【九、内容主题关键词】
+=======================================
+BMS technology explained
+Battery thermal runaway prevention
+AI in battery management
+Cloud-based battery monitoring
+Predictive maintenance for batteries
+Lithium battery safety standards
+Energy storage system design
+Battery system integration guide
+
+【十、地域限定关键词】
+=======================================
+California home energy storage
+Texas solar battery storage
+Florida battery backup system
+New York commercial energy storage
+Canada residential battery storage
+US energy storage incentives
+Home battery rebate USA
+
+【关键词分组策略】
+=======================================
+1. 首页：核心产品词 + 技术差异化词
+2. 产品页：具体型号 + 规格参数 + 认证关键词
+3. 技术博客：问题型 + 技术主题词
+4. 解决方案页：应用场景词
+5. 白皮书：深度技术词
+
+【北美市场SEO要点】
+=======================================
+- 重点突出UL认证（UL 1973, UL 9540）
+- 强调LFP化学体系的安全性和成本优势
+- 关注IRA税收抵免相关内容
+- 针对美国各州（CA, TX, FL, NY）做本地化内容
+- 使用英语内容为主
+- 内容要专业、技术深度要足够
+- 突出BMS技术优势作为差异化卖点

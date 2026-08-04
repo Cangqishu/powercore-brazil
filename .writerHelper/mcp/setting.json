@@ -1,0 +1,10 @@
+{
+  "text": {
+    "key": "",
+    "url": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+    "model": "",
+    "provider": "tongyi",
+    "extraParams": {}
+  },
+  "updatedAt": 1783998836227
+}

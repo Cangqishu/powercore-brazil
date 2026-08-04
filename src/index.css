@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0A1628;
+  color: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-tech-blue to-tech-green text-tech-dark font-semibold px-6 py-3 rounded-lg hover:shadow-lg hover:shadow-tech-blue/30 transition-all duration-300 hover:scale-105;
+  }
+  
+  .btn-secondary {
+    @apply border-2 border-tech-blue text-tech-blue font-semibold px-6 py-3 rounded-lg hover:bg-tech-blue hover:text-tech-dark transition-all duration-300;
+  }
+  
+  .card {
+    @apply bg-white/5 backdrop-blur-lg rounded-xl border border-white/10 p-6 hover:border-tech-blue/30 transition-all duration-300;
+  }
+  
+  .card-hover {
+    @apply bg-white/5 backdrop-blur-lg rounded-xl border border-white/10 p-6 hover:border-tech-blue/30 hover:shadow-xl hover:shadow-tech-blue/10 hover:-translate-y-1 transition-all duration-300;
+  }
+}

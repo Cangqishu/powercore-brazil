@@ -1,0 +1,138 @@
+========================================================
+            巴西锂电池储能SEO关键词策略
+========================================================
+
+一、市场分析
+----------
+巴西是南美洲最大的储能市场，拥有以下特点：
+- 太阳能资源丰富，分布式发电增长迅速
+- 电价较高，储能经济性好
+- INMETRO认证是强制要求
+- 官方语言：葡萄牙语（葡萄牙语+英语双语策略）
+- 主要城市：圣保罗（São Paulo）、里约热内卢（Rio de Janeiro）、贝洛奥里藏特（Belo Horizonte）
+
+二、核心关键词（葡萄牙语）
+-------------------------
+1. sistema de armazenamento de energia
+   - 搜索量：高
+   - 竞争度：高
+   - 意图：购买决策
+
+2. bateria de lítio para energia solar
+   - 搜索量：高
+   - 竞争度：中
+   - 意图：产品搜索
+
+3. sistema de armazenamento residencial
+   - 搜索量：中
+   - 竞争度：中
+   - 意图：需求明确
+
+4. bateria de lítio para casa
+   - 搜索量：中
+   - 竞争度：低
+   - 意图：家庭用户
+
+5. sistema de energia solar com armazenamento
+   - 搜索量：高
+   - 竞争度：中
+   - 意图：组合搜索
+
+三、核心关键词（英语）
+---------------------
+1. energy storage system Brazil
+   - 搜索量：中
+   - 竞争度：中
+   - 意图：国际买家
+
+2. lithium battery storage Brazil
+   - 搜索量：中
+   - 竞争度：低
+   - 意图：专业买家
+
+3. home energy storage Brazil
+   - 搜索量：中
+   - 竞争度：中
+   - 意图：家庭用户
+
+四、长尾关键词（葡萄牙语）
+-------------------------
+1. melhor sistema de armazenamento de energia 2026
+2. bateria de lítio INMETRO certificada
+3. preço de sistema de armazenamento de energia
+4. sistema de armazenamento de energia para empresa
+5. bateria de lítio para energia solar residencial
+6. como escolher bateria de lítio para energia solar
+7. sistema de backup de energia com bateria de lítio
+8. armazenamento de energia solar fotovoltaica
+9. bateria de lítio LiFePO4 para energia solar
+10. manutenção de sistema de armazenamento de energia
+
+五、长尾关键词（英语）
+---------------------
+1. best energy storage system Brazil 2026
+2. INMETRO certified lithium battery
+3. lithium battery storage price Brazil
+4. commercial energy storage Brazil
+5. solar lithium battery residential
+6. how to choose lithium battery for solar
+7. backup power system lithium battery
+8. solar photovoltaic energy storage
+9. LiFePO4 battery for solar
+10. energy storage system maintenance
+
+六、技术差异化关键词
+-------------------
+1. sistema BMS inteligente (智能BMS系统)
+2. gerenciamento de bateria com IA (AI电池管理)
+3. monitoramento em tempo real (实时监控)
+4. manutenção preditiva (预测性维护)
+5. balanceamento ativo de células (主动均衡)
+
+七、认证关键词
+-------------
+1. INMETRO certificado
+2. CE certificado
+3. IEC 62619
+4. IEC 62620
+5. certificação brasileira
+
+八、关键词布局策略
+-----------------
+首页：
+- 核心关键词：sistema de armazenamento de energia, bateria de lítio
+- 品牌词：PowerCore Brasil
+
+产品页：
+- 产品型号 + 技术参数 + INMETRO认证
+
+博客页：
+- 长尾关键词 + 深度内容
+
+解决方案页：
+- 应用场景关键词
+
+九、巴西市场SEO注意事项
+---------------------
+1. 语言策略：葡萄牙语为主，英语为辅
+2. 认证要求：INMETRO认证是巴西市场的准入门槛
+3. 内容本地化：使用巴西城市名、文化相关案例
+4. 价格策略：巴西货币为雷亚尔（BRL）
+5. 支付方式：支持本地支付方式如Boleto、Pix
+
+十、预期效果
+-----------
+短期（1-3个月）：
+- Google巴西收录页面：15+
+- 核心关键词排名：前50
+- 月访问量：500+
+
+中期（3-6个月）：
+- Google巴西收录页面：30+
+- 核心关键词排名：前20
+- 月访问量：2000+
+
+长期（6-12个月）：
+- Google巴西收录页面：50+
+- 核心关键词排名：前10
+- 月访问量：5000+

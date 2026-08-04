@@ -1,0 +1,22 @@
+{
+  "boundFiles": {
+    "characters": [
+      "c:\\Users\\Administrator\\Documents\\trae_projects\\dulizhan\\设定\\人物设定.md"
+    ],
+    "items": [
+      "c:\\Users\\Administrator\\Documents\\trae_projects\\dulizhan\\设定\\物品设定.md"
+    ],
+    "world": [
+      "c:\\Users\\Administrator\\Documents\\trae_projects\\dulizhan\\设定\\世界设定.md"
+    ],
+    "skills": [
+      "c:\\Users\\Administrator\\Documents\\trae_projects\\dulizhan\\设定\\技能设定.md"
+    ],
+    "scenes": [
+      "c:\\Users\\Administrator\\Documents\\trae_projects\\dulizhan\\设定\\场景设定.md"
+    ],
+    "factions": [
+      "c:\\Users\\Administrator\\Documents\\trae_projects\\dulizhan\\设定\\势力设定.md"
+    ]
+  }
+}

@@ -1,0 +1,236 @@
+=======================================
+FAQ: Home Energy Storage & Lithium Batteries
+Target: North American Market
+=======================================
+
+【FAQ页面结构】
+
+=========================================================
+Section 1: General Questions
+=========================================================
+
+Q1: What is a home energy storage system?
+
+A: A home energy storage system stores electricity from solar panels or the grid for use during peak demand periods, power outages, or when electricity prices are highest. Our systems use lithium iron phosphate (LiFePO4) batteries with smart BMS technology for maximum safety and efficiency.
+
+---
+
+Q2: Why should I choose lithium batteries over lead-acid?
+
+A: Lithium batteries offer several advantages:
+- Longer lifespan (6,000+ cycles vs 1,000-2,000 for lead-acid)
+- Higher energy density (more power in smaller space)
+- Faster charging
+- No maintenance required
+- Better performance in extreme temperatures
+- Smart BMS integration for advanced monitoring
+
+---
+
+Q3: Are lithium batteries safe for home use?
+
+A: Yes, when equipped with a proper BMS. Our systems are UL 1973 and UL 9540 certified, meeting the highest safety standards. Features include:
+- Overcharge/over-discharge protection
+- Thermal runaway prevention
+- Short-circuit suppression
+- Multi-tier safety shutdown
+
+---
+
+Q4: How long do lithium batteries last?
+
+A: Our LiFePO4 batteries have a cycle life of 6,000+ cycles at 80% depth of discharge (DoD). With proper maintenance and smart BMS management, this translates to 10-15 years of service life.
+
+---
+
+Q5: What is the difference between LiFePO4 and NMC batteries?
+
+A: LiFePO4 (Lithium Iron Phosphate) vs NMC (Nickel Manganese Cobalt):
+- LiFePO4: Safer, longer cycle life, lower cost, better thermal stability
+- NMC: Higher energy density, better for EVs
+- For home storage, LiFePO4 is the preferred chemistry due to safety and longevity
+
+=========================================================
+Section 2: BMS Technology Questions
+=========================================================
+
+Q6: What is a BMS and why is it important?
+
+A: BMS stands for Battery Management System. It's the "brain" of the battery that:
+- Monitors individual cell voltages and temperatures
+- Ensures safe operation within limits
+- Balances cells to maximize capacity
+- Provides state of charge (SOC) estimation
+- Enables remote monitoring and diagnostics
+
+---
+
+Q7: What is SOC accuracy and why does it matter?
+
+A: SOC (State of Charge) accuracy refers to how precisely the BMS can determine remaining battery capacity. Our smart BMS achieves ±1.5% accuracy using AI algorithms, compared to ±8% for traditional systems. This prevents unexpected shutdowns and allows deeper discharge without damaging the battery.
+
+---
+
+Q8: What is active cell balancing?
+
+A: Active cell balancing transfers energy from higher-voltage cells to lower-voltage cells, ensuring all cells operate at similar levels. This differs from passive balancing, which wastes energy as heat. Active balancing increases battery life by 20%+ and improves overall system efficiency.
+
+---
+
+Q9: What is predictive maintenance?
+
+A: Our smart BMS uses machine learning to analyze historical data and detect anomalies that indicate potential failure. This allows for 48-hour advance fault warning, enabling proactive maintenance before issues occur.
+
+---
+
+Q10: Can I monitor my battery remotely?
+
+A: Yes! Our systems include cloud-based monitoring that allows you to check battery status, SOC, and performance from anywhere via mobile app or web portal.
+
+=========================================================
+Section 3: North America Specific Questions
+=========================================================
+
+Q11: Are your products UL certified?
+
+A: Yes, all our home energy storage systems are UL 1973 and UL 9540 certified, meeting North American safety standards. We also comply with NFPA 855 fire codes and IEEE 1547 grid interconnection requirements.
+
+---
+
+Q12: What is the IRA tax credit for home energy storage?
+
+A: The Inflation Reduction Act provides a 30% investment tax credit for qualifying home energy storage systems. Our UL-certified systems with smart BMS qualify for this credit.
+
+---
+
+Q13: Do you offer systems for California's SB100 requirements?
+
+A: Yes, our systems are designed to meet California's SB100 goals of 100% clean energy by 2045. They integrate seamlessly with solar installations and meet all state safety and interconnection requirements.
+
+---
+
+Q14: How does your system handle Texas power outages?
+
+A: Our systems provide automatic backup power within milliseconds of a grid outage. The smart BMS ensures batteries are always ready and provides real-time status updates during extended outages.
+
+---
+
+Q15: Can your systems be used in cold climates like Canada?
+
+A: Yes, our systems operate in temperatures from -20°C to +60°C. The smart BMS includes thermal management features to optimize performance in extreme conditions.
+
+=========================================================
+Section 4: Installation & Maintenance Questions
+=========================================================
+
+Q16: How long does installation take?
+
+A: Typical installation takes 1-2 days for residential systems, depending on complexity. Our certified installers handle all aspects of the installation, including electrical connections and system testing.
+
+---
+
+Q17: Do I need professional installation?
+
+A: Yes, we recommend professional installation by certified technicians to ensure safety and compliance with local electrical codes.
+
+---
+
+Q18: What maintenance is required?
+
+A: Lithium batteries require minimal maintenance. The smart BMS monitors battery health and alerts you to any issues. We recommend an annual inspection by a certified technician.
+
+---
+
+Q19: What is the warranty?
+
+A: We offer a 10-year warranty on our home energy storage systems, covering defects in materials and workmanship. The battery warranty guarantees 80% capacity retention over the warranty period.
+
+---
+
+Q20: Can I expand my system later?
+
+A: Yes, our modular systems allow for easy expansion. You can add additional battery modules as your energy needs grow.
+
+=========================================================
+Section 5: Solar Integration Questions
+=========================================================
+
+Q21: Can your system integrate with solar panels?
+
+A: Yes, our systems are designed for seamless integration with solar PV systems. They work with all major inverter brands and support both grid-tie and off-grid configurations.
+
+---
+
+Q22: How does solar + storage work?
+
+A: During the day, solar panels generate electricity that powers your home and charges the battery. Excess energy is stored for use at night or during power outages. The smart BMS optimizes charging and discharging for maximum savings.
+
+---
+
+Q23: What is self-consumption rate?
+
+A: Self-consumption rate is the percentage of solar energy you use directly in your home rather than exporting to the grid. With energy storage, you can increase self-consumption from ~30% to ~80%, significantly reducing electricity bills.
+
+---
+
+Q24: Can I go off-grid with your system?
+
+A: Yes, our systems support off-grid configurations when paired with solar panels and a backup generator. The smart BMS manages energy flow to ensure reliable power.
+
+---
+
+Q25: How much money can I save with solar + storage?
+
+A: Savings depend on your electricity rates, solar production, and usage patterns. Typical savings range from 30-60% on electricity bills, with additional savings from demand charge reduction in commercial applications.
+
+=========================================================
+Section 6: Technical Specification Questions
+=========================================================
+
+Q26: What is the difference between AC and DC coupling?
+
+A: 
+- AC coupling: Solar inverter feeds into the grid, and the storage system connects separately. Simpler, compatible with existing solar.
+- DC coupling: Solar panels connect directly to the storage system's inverter. More efficient, better for new installations.
+
+---
+
+Q27: What is the maximum depth of discharge (DoD)?
+
+A: Our LiFePO4 batteries can be discharged to 100% DoD, but we recommend 80% for optimal lifespan. The smart BMS manages DoD to maximize battery longevity.
+
+---
+
+Q28: What is the round-trip efficiency?
+
+A: Our systems achieve 90%+ round-trip efficiency, meaning 90% of the energy stored can be retrieved. This is among the highest in the industry.
+
+---
+
+Q29: What communication protocols do you support?
+
+A: Our systems support Wi-Fi, CAN bus, RS485, and Ethernet for communication. We also offer cloud connectivity for remote monitoring.
+
+---
+
+Q30: What certifications do your products have?
+
+A: 
+- UL 1973: Energy Storage Systems
+- UL 9540: Energy Storage Systems
+- UL 9540A: Thermal Runaway Testing
+- CE: European Conformity
+- UN 38.3: Transportation Safety
+- IEC 62133: Battery Safety
+
+=========================================================
+【FAQ SEO优化要点】
+=========================================================
+
+1. 关键词密度：自然融入问题和答案中
+2. 结构化数据：使用FAQ schema标记
+3. 内部链接：链接到产品页、博客、白皮书
+4. 长尾关键词：问题型关键词覆盖
+5. 内容长度：30个问题，全面覆盖用户疑问
+6. 北美市场：突出UL认证、IRA、各州特点
+7. 技术深度：BMS相关问题体现专业性
