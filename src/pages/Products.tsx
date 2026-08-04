@@ -1,9 +1,10 @@
 import { useState } from 'react';
-import { Battery, ArrowRight, Filter, Shield, Zap, Thermometer, Weight, CheckCircle, AlertCircle, Loader2 } from 'lucide-react';
+import { Battery, ArrowRight, Filter, Shield, Zap, Thermometer, Weight, CheckCircle, AlertCircle, Loader2, ShoppingCart } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { products, getProductById, type Product } from '../data/products';
 import { submitQuote, type QuoteData } from '../lib/quote';
+import { useCartStore } from '@/stores/cart';
 
 function ProductCard({ product }: { product: Product }) {
   return (
@@ -68,6 +69,7 @@ export default function Products() {
   const { id } = useParams<{ id: string }>();
   const [category, setCategory] = useState<'all' | 'residential' | 'commercial'>('all');
   const selectedProduct = id ? getProductById(id) : null;
+  const { addItem } = useCartStore();
 
   const [quoteForm, setQuoteForm] = useState<QuoteFormState>(initialForm);
   const [submitStatus, setSubmitStatus] = useState<SubmitStatus>('idle');
@@ -217,9 +219,28 @@ export default function Products() {
                 </div>
               </div>
 
-              <Link to="#quote" className="btn-primary w-full text-center">
-                Request Quote
-              </Link>
+              <div className="flex gap-3">
+                <button
+                  onClick={() => {
+                    addItem({
+                      id: selectedProduct.id,
+                      name: selectedProduct.name,
+                      model: selectedProduct.model,
+                      price: selectedProduct.price,
+                      imageUrl: selectedProduct.imageUrl,
+                      capacity: selectedProduct.capacity,
+                      category: selectedProduct.category,
+                    });
+                  }}
+                  className="btn-primary flex-1 flex items-center justify-center gap-2"
+                >
+                  <ShoppingCart className="w-5 h-5" />
+                  Add to Cart
+                </button>
+                <a href="#quote" className="btn-secondary flex-1 text-center">
+                  Request Quote
+                </a>
+              </div>
             </div>
           </div>
 
