@@ -10,6 +10,7 @@ import {
   Truck,
   MapPin,
   Package,
+  Lock,
 } from 'lucide-react';
 import { useCartStore } from '@/stores/cart';
 import { useAuthStore } from '@/stores/auth';
@@ -72,6 +73,35 @@ export default function Checkout() {
           <Link to="/products" className="btn-primary inline-block">
             Browse Products
           </Link>
+        </div>
+      </div>
+    );
+  }
+
+  // 未登录用户跳转到登录页
+  if (!user) {
+    return (
+      <div className="min-h-screen bg-tech-dark pt-24 pb-16 flex items-center justify-center px-4">
+        <div className="text-center max-w-md">
+          <div className="w-16 h-16 bg-tech-blue/10 rounded-full flex items-center justify-center mx-auto mb-4">
+            <Lock className="w-8 h-8 text-tech-blue" />
+          </div>
+          <h1 className="text-xl font-bold text-white mb-2">Sign in to checkout</h1>
+          <p className="text-gray-400 mb-6">Please sign in to your account to complete your purchase.</p>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <button
+              onClick={() => navigate('/login', { state: { from: '/checkout' } })}
+              className="btn-primary"
+            >
+              Sign In
+            </button>
+            <button
+              onClick={() => navigate('/register', { state: { from: '/checkout' } })}
+              className="btn-secondary"
+            >
+              Create Account
+            </button>
+          </div>
         </div>
       </div>
     );

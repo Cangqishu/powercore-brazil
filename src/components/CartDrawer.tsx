@@ -1,9 +1,11 @@
-import { X, Plus, Minus, Trash2, ShoppingBag, ArrowRight } from 'lucide-react';
+import { X, Plus, Minus, Trash2, ShoppingBag, ArrowRight, Lock } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useCartStore } from '@/stores/cart';
+import { useAuthStore } from '@/stores/auth';
 
 export default function CartDrawer() {
   const { items, isOpen, closeCart, updateQuantity, removeItem, getTotalPrice, getTotalItems } = useCartStore();
+  const { user } = useAuthStore();
 
   return (
     <>
@@ -115,14 +117,26 @@ export default function CartDrawer() {
             <p className="text-gray-500 text-xs">
               Shipping and taxes calculated at checkout.
             </p>
-            <Link
-              to="/checkout"
-              onClick={closeCart}
-              className="w-full bg-gradient-to-r from-tech-blue to-tech-green text-tech-dark font-semibold py-3 rounded-lg flex items-center justify-center gap-2 hover:opacity-90 transition-opacity"
-            >
-              Proceed to Checkout
-              <ArrowRight className="w-4 h-4" />
-            </Link>
+            {user ? (
+              <Link
+                to="/checkout"
+                onClick={closeCart}
+                className="w-full bg-gradient-to-r from-tech-blue to-tech-green text-tech-dark font-semibold py-3 rounded-lg flex items-center justify-center gap-2 hover:opacity-90 transition-opacity"
+              >
+                Proceed to Checkout
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            ) : (
+              <Link
+                to="/login"
+                state={{ from: '/checkout' }}
+                onClick={closeCart}
+                className="w-full bg-gradient-to-r from-tech-blue to-tech-green text-tech-dark font-semibold py-3 rounded-lg flex items-center justify-center gap-2 hover:opacity-90 transition-opacity"
+              >
+                <Lock className="w-4 h-4" />
+                Sign in to Checkout
+              </Link>
+            )}
             <button
               onClick={closeCart}
               className="w-full text-gray-400 hover:text-white text-sm font-medium transition-colors"

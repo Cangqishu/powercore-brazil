@@ -1,5 +1,5 @@
 -- ============================================
--- 创建 create_order RPC 函数 - 绕过 RLS 安全插入订单
+-- 创建 create_order RPC 函数 - 仅登录用户可下单
 -- 在 Supabase SQL Editor 中执行此文件
 -- ============================================
 
@@ -14,14 +14,21 @@ DECLARE
     new_order_id UUID;
     new_order_number VARCHAR(50);
     result JSONB;
+    current_user_id UUID;
 BEGIN
+    -- 检查是否已登录
+    current_user_id := auth.uid();
+    IF current_user_id IS NULL THEN
+        RETURN jsonb_build_object('success', false, 'error', 'Authentication required');
+    END IF;
+
     -- 生成订单号
     new_order_number := COALESCE(
         order_data->>'order_number',
         'PC-' || UPPER(substr(encode(gen_random_bytes(8), 'hex'), 1, 8))
     );
 
-    -- 插入订单
+    -- 插入订单（强制使用当前登录用户 ID）
     INSERT INTO orders (
         user_id,
         order_number,
@@ -38,7 +45,7 @@ BEGIN
         notes,
         customer_email
     ) VALUES (
-        order_data->>'user_id'::UUID,
+        current_user_id,
         new_order_number,
         order_data->'items',
         COALESCE((order_data->>'subtotal')::NUMERIC, 0),
@@ -71,20 +78,20 @@ EXCEPTION WHEN OTHERS THEN
 END;
 $$;
 
--- 2. 授予所有角色执行权限
-GRANT EXECUTE ON FUNCTION create_order(JSONB) TO anon;
+-- 2. 仅授予 authenticated 角色执行权限（不含 anon）
+REVOKE EXECUTE ON FUNCTION create_order(JSONB) FROM anon;
 GRANT EXECUTE ON FUNCTION create_order(JSONB) TO authenticated;
 
--- 3. 同时确保 orders 表的 GRANT 正确
-GRANT INSERT ON orders TO anon;
+-- 3. 清理 orders 表的 INSERT 权限 - 移除 anon 的 INSERT 权限
+REVOKE INSERT ON orders FROM anon;
 GRANT INSERT ON orders TO authenticated;
 GRANT SELECT ON orders TO authenticated;
 
 -- 4. 通知 PostgREST 重新加载 schema
 NOTIFY pgrst, 'reload schema';
 
--- 5. 验证函数已创建
-SELECT proname, prosecurity, proacl 
+-- 5. 验证
+SELECT proname, prosecurity 
 FROM pg_proc 
 WHERE proname = 'create_order';
 
