@@ -119,26 +119,29 @@ export default function Checkout() {
           country: shipping.country,
         },
         payment_method: payment.method,
-        payment_status: 'pending',
-        order_status: 'pending',
         notes: payment.notes || null,
         customer_email: shipping.email,
       };
 
-      const { data, error: insertError } = await supabase
-        .from('orders')
-        .insert([orderData])
-        .select('id')
-        .single();
+      // 使用 RPC 函数 create_order 绕过 RLS 限制（支持游客和登录用户下单）
+      const { data: rpcResult, error: rpcError } = await supabase
+        .rpc('create_order', { order_data: orderData });
 
-      if (insertError) {
-        console.error('Order insert error:', insertError);
+      if (rpcError) {
+        console.error('Order RPC error:', rpcError);
         setStatus('error');
         setError('Failed to place order. Please try again.');
         return;
       }
 
-      setOrderId(orderData.order_number);
+      if (rpcResult && rpcResult.success === false) {
+        console.error('Order creation failed:', rpcResult.error);
+        setStatus('error');
+        setError(`Order failed: ${rpcResult.error}`);
+        return;
+      }
+
+      setOrderId(rpcResult?.order_number || orderData.order_number);
       clearCart();
       setStep('success');
     } catch (err) {

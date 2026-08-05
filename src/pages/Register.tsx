@@ -21,10 +21,10 @@ export default function Register() {
   }, [initialize]);
 
   useEffect(() => {
-    if (initialized && user && !success) {
+    if (initialized && user) {
       navigate('/account', { replace: true });
     }
-  }, [user, initialized, navigate, success]);
+  }, [user, initialized, navigate]);
 
   const validatePassword = (pwd: string) => {
     return pwd.length >= 6;
@@ -54,7 +54,12 @@ export default function Register() {
     if (signUpError) {
       setError(signUpError);
     } else {
-      setSuccess(true);
+      // 如果已获得 session（邮箱确认已关闭），useEffect 会自动跳转到 /account
+      // 如果未获得 session（需邮箱确认），显示提示页面
+      const currentUser = useAuthStore.getState().user;
+      if (!currentUser) {
+        setSuccess(true);
+      }
     }
   };
 

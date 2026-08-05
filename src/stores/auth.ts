@@ -84,20 +84,11 @@ export const useAuthStore = create<AuthState>((set, get) => ({
 
       if (error) return { error: error.message };
 
-      if (data.user) {
-        const { error: profileError } = await supabase
-          .from('profiles')
-          .insert([
-            {
-              id: data.user.id,
-              email: email,
-              full_name: fullName,
-            },
-          ]);
-
-        if (profileError) {
-          console.error('[Auth] profile insert error:', profileError);
-        }
+      // profile 由数据库触发器 handle_new_user() 自动创建，无需手动插入
+      // 如果注册后直接获得 session（邮箱确认已关闭），立即拉取 profile
+      if (data.user && data.session) {
+        set({ user: data.user });
+        await get().fetchProfile();
       }
 
       return { error: null };
