@@ -172,8 +172,8 @@ export default function Checkout() {
       }
 
       setOrderId(rpcResult?.order_number || orderData.order_number);
-      clearCart();
       setStep('success');
+      clearCart();
     } catch (err) {
       console.error('Checkout error:', err);
       setStatus('error');
